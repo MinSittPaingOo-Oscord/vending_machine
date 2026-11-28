@@ -154,5 +154,3 @@ vendor/bin/phpunit tests/ProductsControllerTest.php
 ```
 
 ```[cite: 11, 28, 29]
-
-```
