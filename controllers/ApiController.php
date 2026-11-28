@@ -1,7 +1,7 @@
 <?php
 
 require_once __DIR__ . '/../models/User.php';
-require_once __DIR__ . '/../core/JwtHelper.php';
+require_once __DIR__ . '/../core/JWTHelper.php';
 require_once __DIR__ . '/../core/ProductValidator.php';
 require_once __DIR__ . '/ProductsController.php';
 
